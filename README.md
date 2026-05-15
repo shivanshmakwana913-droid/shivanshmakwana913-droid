@@ -1,36 +1,44 @@
-# Hi there! I'm Shivansh Makwana 👋
+<h1 align="center">Hi 👋, I'm Shivansh Makwana</h1>
+<h3 align="center">Full Stack Developer | Crafting Premium Web Experiences</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=45E9FF&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;UI%2FUX+Enthusiast;Open+Source+Contributor;Problem+Solver" alt="Typing SVG" />
-</p>
-
-### 💻 About Me
-I am a passionate **Full Stack Developer** specializing in building modern, scalable web applications. My goal is to create digital solutions that are not only functional but also visually stunning.
-
-- 🚀 Currently building: **[SelFolio](https://github.com/shivanshmakwana913-droid/Portfolio-Generator)** (Ultimate Portfolio Generator)
-- 🧠 Learning: **Advanced Cloud Architecture & System Design**
-- 💬 Ask me about: **React, JavaScript, and Frontend Aesthetics**
-
-### 🛠️ Tech Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
-  
-</p>
-
-### 📊 GitHub Stats (Live Alternatives)
-<p align="center">
-  <!-- GitHub Streak Stats (Working) -->
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=shivanshmakwana913-droid&theme=tokyonight" />
-  
-  <!-- GitHub Profile Summary Cards (Working) -->
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shivanshmakwana913-droid&theme=tokyonight" />
+<img src="https://komarev.com/ghpvc/?username=shivanshmakwana913-droid&color=blueviolet" alt="Views" />
 </p>
 
 ---
 
-### 📫 Connect with me
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />](https://linkedin.com/in/shivansh-makwana-a5bbb93a2)
-[<img src="https://img.shields.io/badge/gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:shivanshmakwana913@gmail.com)
+### 🚀 About Me
+I am a dedicated **Full Stack Developer** who loves building responsive and interactive web applications. I focus on writing clean code and creating beautiful user interfaces using modern CSS frameworks.
+
+- 🏆 **Top Project:** [SelFolio (Portfolio Generator)](https://github.com/shivanshmakwana913-droid/Portfolio-Generator)
+- 🌱 I’m currently refining my **React.js and Tailwind CSS** skills.
+- 💬 Ask me about: **Frontend Architecture, Responsive Design, and JavaScript Logic**.
+- 📫 LinkedIn: [shivansh-makwana-a5bbb93a2](https://linkedin.com/in/shivansh-makwana-a5bbb93a2)
+
+### 🛠️ My Tech Stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,bootstrap,tailwind,git,vscode" />
+</p>
+
+### 🏆 Top Projects (Ranked)
+1. **[SelFolio - Portfolio Generator](https://github.com/shivanshmakwana913-droid/Portfolio-Generator)** 🌟 
+   - *React, Tailwind CSS* - High-end portfolio builder with 10+ premium themes.
+2. **[My Portfolio](https://github.com/shivanshmakwana913-droid/My-Portfolio)** 👤
+   - *Personal Branding* - My official landing page showcasing my identity and work.
+3. **[Expense Tracker](https://github.com/shivanshmakwana913-droid/expense-tracker)** 💰
+   - *JavaScript Logic* - A functional tool to manage daily expenses and financial data.
+4. **[Architect Website](https://github.com/shivanshmakwana913-droid/prime-architect-website)** 🏛️
+   - *Bootstrap & UI* - A professional, mobile-responsive layout for architectural firms.
+5. **[Neon Tic-Tac-Toe](https://github.com/shivanshmakwana913-droid/tic-tac-toe-neon)** 🎮
+   - *CSS Animations* - An interactive game with advanced neon styling.
+
+### 📈 GitHub Analytics (Live)
+<p align="center">
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=shivanshmakwana913-droid&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shivanshmakwana913-droid&theme=tokyonight" />
+</p>
+
+---
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+</p>
