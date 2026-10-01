@@ -1,80 +1,232 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=240&section=header&text=Shivansh%20Makwana&fontSize=42&fontAlignY=35&desc=Full%20Stack%20and%20Backend%20Engineer&descSize=16&descAlignY=55&theme=neutral" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=230&section=header&text=Shivansh%20Makwana&fontSize=44&fontAlignY=35&desc=I%20build%20things%20people%20actually%20use.&descSize=17&descAlignY=56&theme=tokyonight" alt="Shivansh Makwana Header"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=24&duration=3000&pause=1200&color=8A2BE2&center=true&vCenter=true&width=620&lines=Full+Stack+Software+Developer;Backend+%26+API+Architect;MERN+Stack+Engineer;Crafting+Futuristic+Workspace+UIs" alt="Typing SVG" />
+  <a href="https://github.com/shivanshmakwana913-droid">
+    <img src="https://img.shields.io/badge/GitHub-shivanshmakwana913--droid-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://linkedin.com/in/shivansh-makwana">
+    <img src="https://img.shields.io/badge/LinkedIn-Shivansh%20Makwana-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=shivanshmakwana913-droid&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS" />
+</p>
+
+<br>
+
+## ⚡ A little about me
+
+```js
+const shivansh = {
+    role: "Full Stack Developer",
+    stack: ["MongoDB", "Express", "React", "Node.js"],
+    currentlyBuilding: "Raabta",
+    currentlyLearning: ["Backend Architecture", "System Design", "MySQL"],
+    mindset: "Build → Break → Learn → Rebuild",
+    goal: "Turn ideas into useful products."
+};
+```
+
+I'm a **B.Tech CSE student and Full Stack Developer** who enjoys turning ideas into real, interactive products.
+
+I don't just like writing code — I like figuring out **how the whole thing works**, from UI → API → database → realtime communication → deployment.
+
+> 💡 **My rule:** If I can imagine it, I'll try to build it.
+
+---
+
+## 🚀 Currently Building — RAABTA
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=90&text=RAABTA&fontSize=38&fontColor=ffffff&animation=fadeIn" />
+</p>
+
+### 💬 A realtime communication platform
+
+**Raabta** is my MERN-based realtime chat application focused on making conversations more than just messages.
+
+**Built with:**
+
+`React` `Node.js` `Express` `MongoDB` `Socket.IO` `JWT` `Cloudinary`
+
+### ✨ What Raabta explores
+
+- 🔐 JWT Authentication
+- 💬 One-to-One Realtime Chat
+- 👥 Group Conversations
+- 🟢 Online / Offline Presence
+- ✍️ Typing Indicators
+- ✓ Delivered & Seen States
+- 🔔 Notifications
+- 🧵 Reply / Edit / Delete Messages
+- ❤️ Message Reactions
+- 📅 Plans & Events inside conversations
+- 📎 Media Uploads
+- 📱 Responsive Chat Experience
+
+> **Raabta isn't just a chat app. It's my playground for learning realtime systems and building production-style features.**
+
+---
+
+## 🧠 My Development Stack
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
+</p>
+
+### Backend & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
+</p>
+
+### Tools & Workflow
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
+</p>
+
+---
+
+## 🛠️ Things I've Built
+
+### 💬 Raabta — Realtime Communication Platform
+
+**MERN · Socket.IO · JWT · MongoDB · Cloudinary**
+
+A realtime messaging platform designed around conversations, presence, media, groups and interactive chat features.
+
+**Focus:** Realtime systems • APIs • Authentication • Database architecture
+
+---
+
+### 💰 Expense Tracker
+
+**JavaScript · LocalStorage · HTML · CSS**
+
+A personal expense management application with transaction tracking, persistent local data and a clean interface.
+
+**Focus:** State management • Browser storage • UI logic
+
+---
+
+### 🎮 Neon Tic-Tac-Toe
+
+**HTML · CSS · JavaScript**
+
+A neon-inspired interactive game built with vanilla JavaScript, animations and responsive UI.
+
+**Focus:** DOM manipulation • Game logic • UI interactions
+
+---
+
+### 🌐 Personal Portfolio
+
+**React · Tailwind CSS**
+
+A personal developer portfolio focused on presenting projects, skills and work in a modern interactive interface.
+
+**Focus:** React • Component architecture • Responsive design
+
+---
+
+## 🧩 What I'm Learning Right Now
+
+```text
+Frontend        ████████████████████░░  React & UI Engineering
+Backend         ██████████████████░░░░  Node.js & Express
+Database        ████████████████░░░░░░  MongoDB & MySQL
+Realtime        ███████████████░░░░░░░  Socket.IO
+Architecture    ████████████░░░░░░░░░░  System Design
+```
+
+Currently going deeper into:
+
+- ⚙️ Backend architecture
+- 🔌 REST APIs & realtime APIs
+- 🗄️ Database design
+- 🔐 Authentication & authorization
+- 🧠 System design fundamentals
+- 🚀 Building production-ready MERN applications
+
+---
+
+## 🎯 The Kind of Developer I Want To Become
+
+Not someone who only knows how to use a framework.
+
+I want to understand **why things work**.
+
+```text
+Idea
+  ↓
+Design
+  ↓
+Frontend
+  ↓
+API
+  ↓
+Database
+  ↓
+Realtime / Logic
+  ↓
+Deployment
+  ↓
+Real Users
+```
+
+That's the direction I'm working toward.
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=shivanshmakwana913-droid&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=shivanshmakwana913-droid&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shivanshmakwana913-droid&color=8a2be2&style=flat-square&label=NEXUS+VISITS" alt="Profile Views Indicator" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/github/followers/shivanshmakwana913-droid?label=Followers&style=flat-square&color=00f2fe" alt="GitHub Followers Badge" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshmakwana913-droid&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## 📖 System Brief
+## 🌱 Beyond Code
 
-Hello, Operator! I am a **Full Stack Developer** and **Backend Systems Engineer** focused on building high-performance, responsive web architectures and sleek interactive layouts. I specialize in designing robust API layers, writing schema-enforced database models, and constructing premium futuristic user experiences that run synchronously on the web.
+I believe good developers aren't built only by coding.
 
----
+Outside the terminal, I enjoy:
 
-## 🛠️ Technology Stack Matrices
+🎨 Sketching & Art  
+🎤 Singing  
+💃 Dancing  
+🧠 Learning & Self Improvement  
+💡 Exploring new product ideas
 
-<div align="center">
-
-| Core Focus | Technologies |
-| :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=js,html,css" alt="Languages" /> |
-| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb" alt="Database" /> |
-| **Dev Tools / Workflow** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,tailwind" alt="Dev Tools" /> |
-
-</div>
+Sometimes the best coding ideas come when you're **not coding.**
 
 ---
 
-## 🏆 Top Projects (Ranked Portfolio)
-
-### 1. 🌌 [NexusTask // Futuristic Workspace Console](https://github.com/shivanshmakwana913-droid/todo-app)
-* **Stack**: Node.js, Express, MongoDB, Mongoose, Vanilla JS (State-managed), Glassmorphism CSS.
-* **Core**: A premium task manager console featuring a 3D preloader check sequence, context switcher for Operator DB profiles, dynamic SVG efficiency index gauge, live search, query sorting, parameters modal editor, and transactional toast alerts.
-
-### 🏆 [SelFolio // Dynamic Portfolio Compiler](https://github.com/shivanshmakwana913-droid/Portfolio-Generator)
-* **Stack**: React.js, Tailwind CSS, Local Storage API.
-* **Core**: A modern, high-converting portfolio engine allowing developers to generate and compile responsive layouts utilizing 10+ custom themes.
-
-### 🎓 [Student MongoDB Database Seeder Utility](https://github.com/shivanshmakwana913-droid/student-app)
-* **Stack**: Node.js, Mongoose, MongoDB.
-* **Core**: A developer administration utility enforcing Mongoose schema validations to swallow, parser, and seed sample operator registries.
-
-### 🎮 [Neon Tic-Tac-Toe Game Node](https://github.com/shivanshmakwana913-droid/tic-tac-toe-neon)
-* **Stack**: HTML5, CSS3 Variables, ES6 JavaScript.
-* **Core**: A lightweight client game node utilizing keyframe animations, glowing border panels, and sound state buffers.
-
----
-
-## 📊 Live GitHub Analytics
+## 📬 Let's Connect
 
 <p align="center">
-  <img height="185px" src="https://github-readme-stats.vercel.app/api?username=shivanshmakwana913-droid&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats Card" />
-  &nbsp;&nbsp;
-  <img height="185px" src="https://github-readme-streak-stats.herokuapp.com/?user=shivanshmakwana913-droid&theme=radical&hide_border=true" alt="GitHub Streak Card" />
+  <a href="https://linkedin.com/in/shivansh-makwana">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:shivanshmakwana913@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shivanshmakwana913-droid&theme=radical" alt="Commit Languages Indicator" />
+  <i>Building today. Learning every day. Shipping tomorrow.</i>
 </p>
 
----
+<br>
 
-## ✉️ Connect with the Operator
-
-* **LinkedIn Profile**: [shivansh-makwana-a5bbb93a2](https://linkedin.com/in/shivansh-makwana-a5bbb93a2)
-* **Email Directive**: [shivanshmakwana913@gmail.com](mailto:shivanshmakwana913@gmail.com)
-
-<div align="center">
-  <br />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&theme=neutral" alt="Footer Banner" />
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+</p>
