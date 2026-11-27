@@ -1,232 +1,148 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=230&section=header&text=Shivansh%20Makwana&fontSize=44&fontAlignY=35&desc=I%20build%20things%20people%20actually%20use.&descSize=17&descAlignY=56&theme=tokyonight" alt="Shivansh Makwana Header"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/shivanshmakwana913-droid">
-    <img src="https://img.shields.io/badge/GitHub-shivanshmakwana913--droid-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://linkedin.com/in/shivansh-makwana">
-    <img src="https://img.shields.io/badge/LinkedIn-Shivansh%20Makwana-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=shivanshmakwana913-droid&style=for-the-badge&color=8A2BE2&label=PROFILE+VIEWS" />
-</p>
+# Shivansh Makwana
 
-<br>
+**B.Tech Computer Science Student • Full-Stack MERN Developer**
 
-## ⚡ A little about me
+Building scalable, real-time web applications and lightweight user-focused products from UI to deployment.
 
-```js
-const shivansh = {
-    role: "Full Stack Developer",
-    stack: ["MongoDB", "Express", "React", "Node.js"],
-    currentlyBuilding: "Raabta",
-    currentlyLearning: ["Backend Architecture", "System Design", "MySQL"],
-    mindset: "Build → Break → Learn → Rebuild",
-    goal: "Turn ideas into useful products."
-};
-```
+[![GitHub](https://img.shields.io/badge/GitHub-shivanshmakwana913--droid-181717?style=flat-square&logo=github)](https://github.com/shivanshmakwana913-droid)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shivansh%20Makwana-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/shivansh-makwana)
+[![Email](https://img.shields.io/badge/Email-shivanshmakwana913%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shivanshmakwana913@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=shivanshmakwana913-droid&style=flat-square&color=0e75b6&label=Profile+Views)
 
-I'm a **B.Tech CSE student and Full Stack Developer** who enjoys turning ideas into real, interactive products.
-
-I don't just like writing code — I like figuring out **how the whole thing works**, from UI → API → database → realtime communication → deployment.
-
-> 💡 **My rule:** If I can imagine it, I'll try to build it.
+</div>
 
 ---
 
-## 🚀 Currently Building — RAABTA
+## About Me
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=90&text=RAABTA&fontSize=38&fontColor=ffffff&animation=fadeIn" />
-</p>
+I am a **B.Tech Computer Science & Engineering** student at **SGSITS Indore (2022–2026)** and a **Full-Stack MERN Developer** focused on building interactive, production-style web applications. I enjoy working across the entire stack—from responsive React interfaces and real-time WebSocket systems to REST APIs, database modeling, and cloud deployment.
 
-### 💬 A realtime communication platform
+## Currently Working On
 
-**Raabta** is my MERN-based realtime chat application focused on making conversations more than just messages.
-
-**Built with:**
-
-`React` `Node.js` `Express` `MongoDB` `Socket.IO` `JWT` `Cloudinary`
-
-### ✨ What Raabta explores
-
-- 🔐 JWT Authentication
-- 💬 One-to-One Realtime Chat
-- 👥 Group Conversations
-- 🟢 Online / Offline Presence
-- ✍️ Typing Indicators
-- ✓ Delivered & Seen States
-- 🔔 Notifications
-- 🧵 Reply / Edit / Delete Messages
-- ❤️ Message Reactions
-- 📅 Plans & Events inside conversations
-- 📎 Media Uploads
-- 📱 Responsive Chat Experience
-
-> **Raabta isn't just a chat app. It's my playground for learning realtime systems and building production-style features.**
+- Scaling **Raabta** with richer real-time messaging, presence, and group collaboration workflows.
+- Refining **Masakali** for mobile-first performance, Web Audio DSP effects, and sub-1MB bundle efficiency.
+- Deepening my understanding of **Backend Architecture**, **System Design**, and **SQL/NoSQL Database Design**.
 
 ---
 
-## 🧠 My Development Stack
+## Technical Skills
 
-### Frontend
+**Frontend**  
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
-</p>
+**Backend & Databases**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-### Backend & Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" />
-</p>
-
-### Tools & Workflow
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
-</p>
-
----
-
-## 🛠️ Things I've Built
-
-### 💬 Raabta — Realtime Communication Platform
-
-**MERN · Socket.IO · JWT · MongoDB · Cloudinary**
-
-A realtime messaging platform designed around conversations, presence, media, groups and interactive chat features.
-
-**Focus:** Realtime systems • APIs • Authentication • Database architecture
+**Tools & Deployment**  
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 
 ---
 
-### 💰 Expense Tracker
+## Featured Projects
 
-**JavaScript · LocalStorage · HTML · CSS**
+### 1. Raabta — Real-Time Social Messaging Platform
 
-A personal expense management application with transaction tracking, persistent local data and a clean interface.
+**Live Demo:** [raabta-chat-app.vercel.app](https://raabta-chat-app.vercel.app/)
 
-**Focus:** State management • Browser storage • UI logic
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 
----
+A full-stack MERN real-time communication platform built around low-latency messaging, presence tracking, and interactive group conversations.
 
-### 🎮 Neon Tic-Tac-Toe
-
-**HTML · CSS · JavaScript**
-
-A neon-inspired interactive game built with vanilla JavaScript, animations and responsive UI.
-
-**Focus:** DOM manipulation • Game logic • UI interactions
-
----
-
-### 🌐 Personal Portfolio
-
-**React · Tailwind CSS**
-
-A personal developer portfolio focused on presenting projects, skills and work in a modern interactive interface.
-
-**Focus:** React • Component architecture • Responsive design
+- **Authentication & Security:** JWT-based user authentication and protected API/socket sessions.
+- **Real-Time Messaging:** One-to-one and group chats powered by Socket.IO with online/offline presence, typing indicators, and delivered/seen states.
+- **Rich Interactions:** Reply, edit, delete messages, message reactions, in-chat plans & events, notifications, and Cloudinary media uploads.
 
 ---
 
-## 🧩 What I'm Learning Right Now
+### 2. Masakali — Ad-Free Music Streaming & Web Audio Studio
 
-```text
-Frontend        ████████████████████░░  React & UI Engineering
-Backend         ██████████████████░░░░  Node.js & Express
-Database        ████████████████░░░░░░  MongoDB & MySQL
-Realtime        ███████████████░░░░░░░  Socket.IO
-Architecture    ████████████░░░░░░░░░░  System Design
-```
+**Repository:** [github.com/shivanshmakwana913-droid/Masakali-music-app](https://github.com/shivanshmakwana913-droid/Masakali-music-app) | **Live Demo:** [masakalimusicapp.vercel.app](https://masakalimusicapp.vercel.app/)
 
-Currently going deeper into:
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Web Audio API](https://img.shields.io/badge/Web_Audio_API-181717?style=flat-square)
 
-- ⚙️ Backend architecture
-- 🔌 REST APIs & realtime APIs
-- 🗄️ Database design
-- 🔐 Authentication & authorization
-- 🧠 System design fundamentals
-- 🚀 Building production-ready MERN applications
+An ultra-lightweight (< 500 KB bundle), ad-free music streaming web app and real-time audio studio designed for mobile and desktop.
+
+- **Real-Time Web Audio DSP:** 10-Band Equalizer with presets, Slowed + Reverb, 8D Spatial Audio panning, and Live Karaoke vocal remover.
+- **Lyrics & Creator Tools:** Time-synced LRC lyrics, 9:16 Lyric Story Card generator, and a 30-second Ringtone & Status Clipper.
+- **Offline & Mobile Playback:** IndexedDB offline track caching, smart auto-mix queue, and background mobile playback with Media Session controls.
 
 ---
 
-## 🎯 The Kind of Developer I Want To Become
+## Other Projects
 
-Not someone who only knows how to use a framework.
-
-I want to understand **why things work**.
-
-```text
-Idea
-  ↓
-Design
-  ↓
-Frontend
-  ↓
-API
-  ↓
-Database
-  ↓
-Realtime / Logic
-  ↓
-Deployment
-  ↓
-Real Users
-```
-
-That's the direction I'm working toward.
+| Project | Stack | Description | Link |
+| :--- | :--- | :--- | :--- |
+| **Personal Portfolio** | HTML, CSS, JavaScript, React, Tailwind CSS | Developer portfolio showcasing projects, technical skills, and engineering journey. | [Repository](https://github.com/shivanshmakwana913-droid/elite-portfolio) |
+| **Expense Tracker** | JavaScript, LocalStorage, HTML, CSS | Personal expense management app with transaction tracking and persistent browser storage. | — |
+| **Neon Tic-Tac-Toe** | HTML, CSS, JavaScript | Interactive neon-styled browser game with responsive UI and custom game logic. | — |
 
 ---
 
-## 📊 GitHub Activity
+## Experience & Training
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=shivanshmakwana913-droid&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=shivanshmakwana913-droid&theme=tokyonight&hide_border=true" />
-</p>
+- **Full-Stack MERN Specialization** — Built end-to-end web applications covering React.js component architecture, Node.js/Express.js REST APIs, MongoDB schema design, JWT authentication, and production deployments on Vercel and Render.
+- **Independent Full-Stack Product Engineering** — Designed, built, and deployed real-time chat (**Raabta**) and audio streaming (**Masakali**) applications from scratch.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshmakwana913-droid&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+## Education
 
----
-
-## 🌱 Beyond Code
-
-I believe good developers aren't built only by coding.
-
-Outside the terminal, I enjoy:
-
-🎨 Sketching & Art  
-🎤 Singing  
-💃 Dancing  
-🧠 Learning & Self Improvement  
-💡 Exploring new product ideas
-
-Sometimes the best coding ideas come when you're **not coding.**
+- **B.Tech in Computer Science & Engineering** — Shri Govindram Seksaria Institute of Technology and Science (SGSITS), Indore *(2022 – 2026)*  
+  Core coursework: Data Structures & Algorithms, Operating Systems, Computer Networks, Database Management Systems, Software Engineering.
 
 ---
 
-## 📬 Let's Connect
+## GitHub Statistics
 
-<p align="center">
-  <a href="https://linkedin.com/in/shivansh-makwana">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-  <a href="mailto:shivanshmakwana913@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail" />
-  </a>
-</p>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shivanshmakwana913-droid&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=shivanshmakwana913-droid&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
 
-<p align="center">
-  <i>Building today. Learning every day. Shipping tomorrow.</i>
-</p>
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshmakwana913-droid&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</div>
 
-<br>
+## Contribution Activity
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
-</p>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivanshmakwana913-droid&theme=tokyo-night&hide_border=true" alt="Contribution Activity Graph" />
+</div>
+
+---
+
+## Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/shivanshmakwana913-droid)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shivansh-makwana)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivanshmakwana913@gmail.com)
+
+</div>
