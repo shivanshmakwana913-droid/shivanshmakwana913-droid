@@ -1,11 +1,12 @@
 <div align="center">
 
-<!-- Dynamic Typing Hero Banner -->
-<a href="https://elite-portfolio-bay.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=110&lines=Hi%2C+I'm+Shivansh+Makwana+%F0%9F%91%8B;Full-Stack+MERN+%26+Backend%2FAPI+Engineer;Real-Time+Systems+%E2%80%A2+Web+Audio+DSP+%E2%80%A2+Code+%C3%97+Cinema" alt="Shivansh Makwana Typing Banner" />
-</a>
+<!-- Waving Midnight-Indigo Hero Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:6366F1&height=200&section=header&text=Shivansh%20Makwana&fontSize=44&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20MERN%20%E2%80%A2%20Real-Time%20Systems%20%E2%80%A2%20Web%20Audio%20DSP&descAlignY=58&descSize=17" width="100%" alt="Shivansh Makwana Banner" />
 
-**B.Tech CSE @ SGSITS Indore (2022–2026) · Building Production-Grade Web Apps, Real-Time Systems & Audio/AI Experiences**
+<!-- Dynamic Typing Tagline (Single-line, wide canvas so text never clips) -->
+<a href="https://elite-portfolio-bay.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=900&height=48&lines=Full-Stack+MERN+%26+Backend%2FAPI+Engineer;Real-Time+WebSockets+%26+Web+Audio+DSP;Code+%C3%97+Cinema+%E2%80%94+B.Tech+CSE+%40+SGSITS" alt="Shivansh Makwana Typing Tagline" />
+</a>
 
 <br/>
 
@@ -155,16 +156,23 @@ Engineering is half the story — the other half is **how it feels**. Alongside 
 ## 📊 Live GitHub Telemetry
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shivanshmakwana913-droid&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8" alt="Shivansh GitHub Stats" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=shivanshmakwana913-droid&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=F59E0B&currStreakLabel=818CF8" alt="Shivansh GitHub Streak" />
-</div>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivanshmakwana913-droid&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=818CF8" alt="Top Languages" />
-</div>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shivanshmakwana913-droid&theme=tokyonight" width="96%" alt="GitHub Profile Details" />
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivanshmakwana913-droid&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=818CF8&line=6366F1&point=F59E0B" alt="Contribution Activity Graph" />
+<br/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shivanshmakwana913-droid&theme=tokyonight" height="175" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shivanshmakwana913-droid&theme=tokyonight" height="175" alt="Most Commit Language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shivanshmakwana913-droid&theme=tokyonight" height="175" alt="Repos Per Language" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shivanshmakwana913-droid&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=F59E0B&currStreakLabel=818CF8" alt="GitHub Streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivanshmakwana913-droid&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=818CF8&line=6366F1&point=F59E0B" width="96%" alt="Contribution Activity Graph" />
+
 </div>
 
 ---
@@ -175,8 +183,14 @@ Engineering is half the story — the other half is **how it feels**. Alongside 
 
 Open to **Software Engineering Internships**, **Full-Stack / Backend roles**, and **ambitious product collaborations**.
 
+<br/>
+
 [![Portfolio](https://img.shields.io/badge/Explore_Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://elite-portfolio-bay.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shivansh-makwana)
 [![Email](https://img.shields.io/badge/shivanshmakwana913%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivanshmakwana913@gmail.com)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,50:312E81,100:0F172A&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
