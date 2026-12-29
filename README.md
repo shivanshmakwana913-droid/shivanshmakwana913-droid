@@ -24,6 +24,29 @@
 
 ---
 
+## 🕹️ Dev Quest — Live Arcade Arena
+
+<div align="center">
+  <a href="https://elite-portfolio-bay.vercel.app">
+    <img src="./assets/dev-arcade.svg" width="100%" alt="Shivansh Makwana Arcade Game Scene" />
+  </a>
+</div>
+
+<details>
+  <summary><b>🎮 Click to Open Interactive Quest Console (Architecture · Audio DSP · Code × Cinema)</b></summary>
+  <br/>
+
+| Quest Mode | Loadout & Engineering Craft | Flagship Target |
+| :--- | :--- | :--- |
+| **⚔️ Real-Time Backend** | `Express 5`, `Socket.IO 4.8`, `JWT + OTP`, `Rate-Limiting`, `Owner Admin Audit` | [**RAABTA**](https://raabta-chat-app.vercel.app/) |
+| **🎧 Audio DSP Lab** | `Web Audio API`, `10-Band Biquad EQ`, `8D Spatial`, `OfflineAudioContext .wav`, `PWA` | [**MASAKALI**](https://masakalimusicapp.vercel.app/) |
+| **🤖 AI Streaming** | `Server-Sent Events (SSE)`, `Google Gemini/Gemma`, `Multi-Turn Memory` | [**SHIVORA AI**](https://github.com/shivanshmakwana913-droid/Shivora-AI-chatbot) |
+| **🎬 Code × Cinema** | `Cinematic Video Editing`, `Motion Graphics`, `Color Grading`, `3D Parallax UI` | [**ELITE PORTFOLIO**](https://elite-portfolio-bay.vercel.app) |
+
+</details>
+
+---
+
 ## ⚡ Developer Identity
 
 ```ts
@@ -169,10 +192,22 @@ Engineering is half the story — the other half is **how it feels**. Alongside 
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivanshmakwana913-droid&theme=tokyonight&hide_border=true&background=0D1117&ring=818CF8&fire=F59E0B&currStreakLabel=818CF8" alt="GitHub Streak" />
 
-<br/>
+</div>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shivanshmakwana913-droid&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=818CF8&line=6366F1&point=F59E0B" width="96%" alt="Contribution Activity Graph" />
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivanshmakwana913-droid&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=818CF8&line=6366F1&point=F59E0B" width="96%" alt="Contribution Activity Graph" />
+</div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivanshmakwana913-droid/shivanshmakwana913-droid/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shivanshmakwana913-droid/shivanshmakwana913-droid/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/shivanshmakwana913-droid/shivanshmakwana913-droid/output/github-contribution-grid-snake-dark.svg" width="96%" />
+  </picture>
+</div>
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote" />
 </div>
 
 ---
